@@ -1,0 +1,16 @@
+{
+  "name": "live-stats-demo-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo WebSocket server that feeds the Live Stats Figma plugin with simulated poll data",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

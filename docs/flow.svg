@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Data flow: voters, voting backend, WebSocket, Figma plugin, slide layers">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+    <style>
+      .box { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.5; }
+      .title { font: 600 14px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
+      .sub { font: 12px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #57606a; }
+      .edge { stroke: #57606a; stroke-width: 1.5; fill: none; marker-end: url(#arrow); }
+      .edge-label { font: 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #57606a; }
+    </style>
+  </defs>
+
+  <rect x="20" y="70" width="180" height="100" rx="10" class="box"/>
+  <text x="110" y="108" text-anchor="middle" class="title">Voters</text>
+  <text x="110" y="128" text-anchor="middle" class="sub">web app, bot, QR code</text>
+  <text x="110" y="146" text-anchor="middle" class="sub">→ POST /vote</text>
+
+  <rect x="260" y="70" width="200" height="100" rx="10" class="box"/>
+  <text x="360" y="104" text-anchor="middle" class="title">Voting backend</text>
+  <text x="360" y="124" text-anchor="middle" class="sub">counts per poll</text>
+  <text x="360" y="142" text-anchor="middle" class="sub">or demo/server.js</text>
+
+  <rect x="520" y="70" width="180" height="100" rx="10" class="box"/>
+  <text x="610" y="104" text-anchor="middle" class="title">Figma plugin</text>
+  <text x="610" y="124" text-anchor="middle" class="sub">ui.html — WebSocket</text>
+  <text x="610" y="142" text-anchor="middle" class="sub">code.js — layers</text>
+
+  <rect x="760" y="70" width="120" height="100" rx="10" class="box"/>
+  <text x="820" y="104" text-anchor="middle" class="title">Slides</text>
+  <text x="820" y="124" text-anchor="middle" class="sub">stats:total</text>
+  <text x="820" y="142" text-anchor="middle" class="sub">stats:yes …</text>
+
+  <path d="M200,120 L258,120" class="edge"/>
+  <path d="M460,120 L518,120" class="edge"/>
+  <path d="M700,120 L758,120" class="edge"/>
+
+  <text x="229" y="112" text-anchor="middle" class="edge-label">vote</text>
+  <text x="489" y="112" text-anchor="middle" class="edge-label">ws://</text>
+  <text x="729" y="112" text-anchor="middle" class="edge-label">figma.*</text>
+
+  <text x="360" y="200" text-anchor="middle" class="sub">{"type":"stats","payload":{"counts":{"yes":42},"total":57}}</text>
+  <text x="450" y="40" text-anchor="middle" class="sub">push on every vote — no polling, no rebuild of the slide</text>
+</svg>
